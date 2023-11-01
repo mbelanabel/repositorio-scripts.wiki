@@ -7,10 +7,7 @@ distintos pasos que se dan.</p>
 
 
 
-<p>La cuestión es que tu no puedes estar viendo continuamente lo que hacen tus scripts. Es mas, tu haces tus scripts para </p><p>desentenderte
- y automatizar tareas, con lo que no tiene sentido que estés viendo que 
-sucede con cada una de ellas. Por supuesto que no te puedes desenteder 
-de las tareas, y para eso es para lo que utilizas, precisamente el </p><p>log en Bash; para dejar constancia de todo lo que tu script ha realizado.</p>
+<p>La cuestión es que tu no puedes estar viendo continuamente lo que hacen tus scripts. Es mas, tu haces tus scripts para desentenderte y automatizar tareas, con lo que no tiene sentido que estés viendo que sucede con cada una de ellas. Por supuesto que no te puedes desentender de las tareas, y para eso es para lo que utilizas, precisamente el log en Bash; para dejar constancia de todo lo que tu script ha realizado.</p>
 
 
 
@@ -130,7 +127,7 @@ responsable del mensaje.</p>
 
 
 
-<p>Se trata de que cada uno de estos mensajes respondas a las preguntas de </p><p>que, </p><p>quien, </p><p>cuando, </p><p>como y </p><p>porque. O al menos, que responda la mayor parte de estas preguntas.</p>
+<p>Se trata de que cada uno de estos mensajes respondas a las preguntas de que, quien, cuando, como y porque. O al menos, que responda la mayor parte de estas preguntas.</p>
 
 
 
@@ -138,7 +135,7 @@ responsable del mensaje.</p>
 
 
 
-<p>Para trabajar con el log en Bash tienes una herramienta llamada </p><p>logger. Esta </p><p>herramienta o utilidad, te permite insertar mensajes en el </p><p>log del sistema, genera mensajes de </p><p>syslog. La forma mas sencilla de generar un mensaje en </p><p>syslog, es conforme has hecho anteriormente,</p>
+<p>Para trabajar con el log en Bash tienes una herramienta llamada logger. Esta herramienta o utilidad, te permite insertar mensajes en el log del sistema, genera mensajes de syslog. La forma mas sencilla de generar un mensaje en syslog, es conforme has hecho anteriormente,</p>
 
 
 
