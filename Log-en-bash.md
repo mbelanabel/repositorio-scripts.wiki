@@ -27,10 +27,10 @@ distintos pasos que se dan.</p>
 
 
 
-<p>Unlog o registro, no es mas que un archivo, 
+<p>Un log o registro, no es mas que un archivo, 
 normalmente, o una base de datos, donde se escribe de forma secuencial 
 todos los eventos, o las acciones que se realizan, por un determinado 
-proceso. En este caso, en se trataría de registrar en un archivo todos 
+proceso. En este caso, se trataría de registrar en un archivo todos 
 esos acontecimientos que genera tu script, de forma que aunque tu no 
 estés viendo en tiempo real lo que está sucediendo, si que puedes ver, a
  posteriori lo que pasó.</p>
@@ -44,7 +44,7 @@ actividad o errores tanto de hardware como de software.</p>
 
 
 
-<p>Para conocer un poco mas sobre el </p><p>log, puedes ver todo lo que sucede en tu sistema. Para ello, tienes que utilizar la herramienta </p><p>tail, conforme te recomiendo en el capítulo sobre procesar texto del tutorial sobre el terminal.</p>
+<p>Para conocer un poco mas sobre el log, puedes ver todo lo que sucede en tu sistema. Para ello, tienes que utilizar la herramienta tail.</p>
 
 
 
@@ -57,7 +57,7 @@ actividad o errores tanto de hardware como de software.</p>
 
 
 </p><p>Esto te mostrará las últimas 200 líneas del archivo </p><p>/var/log/syslog,
- y además te seguirámos mostrando el resto de entradas que se produzcan en 
+ y además te seguirémos mostrando el resto de entradas que se produzcan en 
 el registro, conforme se vayan produciendo.</p>
 
 
@@ -70,7 +70,7 @@ el registro, conforme se vayan produciendo.</p>
 
 
 
-<p>¿Que es </p><p>syslog? Por </p><p>syslog se entiente tanto el protocolo como la aplicación que envía el mensanje de registro.</p>
+<p>¿Que es syslog?</p><p>Por syslog se entiende tanto el protocolo como la aplicación que envía el mensaje de registro.</p>
 
 
 
