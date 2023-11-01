@@ -1,4 +1,4 @@
-``````
+
 <h3>Log en bash</h3><div class="box py-3 contents" id="yui_3_17_2_1_1698832849537_50"><div class="no-overflow" id="yui_3_17_2_1_1698832849537_49"><span class="filter_mathjaxloader_equation" id="yui_3_17_2_1_1698832849537_48"><p>Dependiendo de la tarea que estés realizando con tu script puede ser 
 recomendable, incluso obligatorio, dejar registro. De esta forma tendrás
  un registro o log, de todo lo que ha ido sucediendo. No solo de los 
@@ -9,9 +9,19 @@ distintos pasos que se dan.</p>
 
 <p>La cuestión es que tu no puedes estar viendo continuamente lo que hacen tus scripts. Es mas, tu haces tus scripts para </p><p>desentenderte
  y automatizar tareas, con lo que no tiene sentido que estés viendo que 
-sucede con cada una de ellas. Por supuesto que no te puedes desentender 
+sucede con cada una de ellas. Por supuesto que no te puedes desenteder 
 de las tareas, y para eso es para lo que utilizas, precisamente el </p><p>log en Bash; para dejar constancia de todo lo que tu script ha realizado.</p>
+
+
+
+<p style=":e class=;"><a href="https://www.atareao.es/wp-content/uploads/2019/08/logging.jpg" style=":ss=;"></a></p><p style=":rc=;">
+
+
+
 <span style=":id=;"></span>
+
+
+
 </p><h2 style=":=;">Log en Bash</h2>
 
 
