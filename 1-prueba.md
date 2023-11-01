@@ -43,25 +43,15 @@ Tampoco te preocupes, mucho sobre este tema, que ya tendrás tiempo de verlo con
 En Bash, hay algunas variables especiales y que están definidas por defecto, y que se refieren al script, al que ha ejecutado el script, o a la máquina en la que se ha ejecutado el script. Así, algunas de ellas son las siguientes,
 
     $0 representa el nombre del script
-    
     $1 – $9 los primeros nueve argumentos que se pasan a un script en Bash
-    
     $# el número de argumentos que se pasan a un script
-    
     $@ todos los argumentos que se han pasado al script
-    
     $? la salida del último proceso que se ha ejecutado
-    
     $$ el ID del proceso del script
-    
     $USER el nombre del usuario que ha ejecutado el script
-    
     $HOSTNAME se refiere al hostname de la máquina en la que se está ejecutando el script
-    
     $SECONDS se refiere al tiempo transcurrido desde que se inició el script, contabilizado en segundos.
-    
     $RANDOM devuelve un número aleatorio cada vez que se lee esta variable.
-    
     $LINENO indica el número de líneas que tiene nuestro script.
 
 Además de estas variables que vienen definidas por defecto en Bash, y que seguro te serán de gran utilidad, también hay normalmente otras, y que se refieren al entorno en el que trabajas. Para conocer estas variables puedes utilizar el comando:
@@ -71,13 +61,9 @@ Además de estas variables que vienen definidas por defecto en Bash, y que segur
 Si lo ejecutas puedes encontrar algunas variables tan interesantes como,
 
     $SHELL que indica el shell que estás ejecutando. En mi caso bash.
-    
     $EDITOR donde está indicado el editor por defecto.
-    
     $HOME la ruta del usuario. En mi caso /home/anabel
-    
     $USERNAME el nombre del usuario. En mi caso anabel
-    
     $PATH la ruta por defecto donde encontrar binarios, etc.
 
 ### ¿Como utilizar los argumentos con tu script?
@@ -152,13 +138,10 @@ Es importante que tengas en cuenta que en Bash no todas las comillas son iguales
 Fíjate, bien en este par de ejemplos. Primero con comillas simples,
 
 ```
-`#!/bin/bash`
-
-`variable1=Juan`
-
-`variable2='Esta es la casa de $variable1'`
-
-`echo variable2`
+#!/bin/bash
+variable1=Juan
+variable2='Esta es la casa de $variable1'
+echo variable2
 ```
 
 La respuesta es
@@ -170,13 +153,10 @@ Es decir, que a variable2 le has asignado estrictamente su contenido.
 En cambio si utilizas comillas dobles, como en el siguiente script,
 
 ```
-`#!/bin/bash`
-
-`variable1=Juan`
-
-`variable2="Esta es la casa de $variable1"`
-
-`echo variable2`
+#!/bin/bash
+variable1=Juan
+variable2="Esta es la casa de $variable1"
+echo variable2
 ```
 
 El resultado es el esperado
@@ -197,33 +177,26 @@ find para buscar archivos y el comando wc para contar líneas,
 Así, para tu script, donde quieres mostrar un texto donde se indique el número de archivos de un directorio, lo puedes hacer como,
 
 ```
-`#!/bin/bash`
-
-`archivos=$(find . -maxdepth 1 -type f | wc -l)`
-
-`echo "Hay $archivos archivos"`
+#!/bin/bash
+archivos=$(find . -maxdepth 1 -type f | wc -l)
+echo "Hay $archivos archivos"
 ```
 
 Como te decía en el apartado anterior, esto mismo se puede hacer con las comillas inclinadas, tal y como puedes ver a continuación,
 
 ```
-`#!/bin/bash`
-
-`archivos=find . -maxdepth 1 -type f | wc -l`
-
-`echo "Hay $archivos archivos"`
+#!/bin/bash
+archivos=find . -maxdepth 1 -type f | wc -l
+echo "Hay $archivos archivos"
 ```
 
 Y, para perfeccionar el script anterior, puedes añadir también los directorios. De esta forma te quedará,
 
 ```
-`#!/bin/bash`
-
-`archivos=$(find . -maxdepth 1 -type f | wc -l)`
-
-`directorios=$(find . -maxdepth 1 -type d | wc -l)`
-
-`echo "Hay $archivos archivos y $directorios directorios"`
+#!/bin/bash
+archivos=$(find . -maxdepth 1 -type f | wc -l)
+directorios=$(find . -maxdepth 1 -type d | wc -l)
+echo "Hay $archivos archivos y $directorios directorios"
 ```
 
 En mi caso, al ejecutar este script en mi directorio de inicio, me devuelve
@@ -233,11 +206,9 @@ Hay 15 archivos y 16 directorios.
 Todo lo que está entre $() se ejecuta, y el resultado se asigna a la variable. Ten en cuenta que si el resultado tiene varias líneas, se mostrará como una línea sola. Por ejemplo,
 
 ```
-`#!/bin/bash`
-
-`listado=$(ls)`
-
-`echo $listado`
+#!/bin/bash
+listado=$(ls)
+echo $listado
 ```
 
 Te devolverá algo como lo siguiente,
@@ -262,9 +233,7 @@ Por otro lado, además de la asignación del resultado de la ejecución de coman
 
 ```
 #!/bin/bash
-
 resultado=$((2*2))
-
 echo $resultado
 ```
 
@@ -272,11 +241,8 @@ Por supuesto que puedes operar con el propio resultado de la operación. Por eje
 
 ```
 #!/bin/bash
-
 resultado=$((2*2))
-
 resultado=$((2*$resultado))
-
 echo $resultado
 ```
 
@@ -286,15 +252,14 @@ Al igual que es posible realizar operaciones aritméticas en el terminal, de la 
 
 Si quieres ver todas las posibilidades que tienes, te recomiendo leas el artículo sobre manipular texto en el terminal. Sin embargo, indicarte algunas operaciones que seguro te serán de utilidad,
 
-    Para extraer parte de un texto, es tan sencillo como
-    
-    echo ${cadena:1:2}
-    En el caso de que lo que quieras hacer es sustituir texto la operación es
-    
-    echo ${texto/de/a}
-    Eliminar todas las apariciones de un texto dentro de otro
-    
-    echo ${texto//de}
+Para extraer parte de un texto, es tan sencillo como
+`echo ${cadena:1:2}`
+
+En el caso de que lo que quieras hacer es sustituir texto la operación es
+`echo ${texto/de/a}`
+
+Eliminar todas las apariciones de un texto dentro de otro
+`echo ${texto//de}`
 
 Estas operaciones las puedes hacer tanto con texto como con números. Al final, al utilizar ${} lo trata como si fuera un texto.
 
