@@ -47,7 +47,7 @@ actividad o errores tanto de hardware como de software.</p>
 
 
 
-<p>Para conocer un poco mas sobre el </p><p>log, puedes ver todo lo que sucede en tu sistema. Para ello, tienes que utilizar la herramienta </p><p>tail, conforme te recomiendo en el capítulo sobre <a href="https://www.atareao.es/tutorial/terminal/procesar-texto-con-head-tail-cat-split/" style=":f=;">procesar texto</a> del tutorial sobre <a href="https://www.atareao.es/tutorial/terminal/procesar-texto-con-head-tail-cat-split/" style=":f=;">el terminal</a>.</p>
+<p>Para conocer un poco mas sobre el </p><p>log, puedes ver todo lo que sucede en tu sistema. Para ello, tienes que utilizar la herramienta </p><p>tail, conforme te recomiendo en el capítulo sobre procesar texto del tutorial sobre el terminal.</p>
 
 
 
@@ -60,12 +60,12 @@ actividad o errores tanto de hardware como de software.</p>
 
 
 </p><p>Esto te mostrará las últimas 200 líneas del archivo </p><p>/var/log/syslog,
- y además te seguirámostrando el resto de entradas que se produzcan en 
+ y además te seguirámos mostrando el resto de entradas que se produzcan en 
 el registro, conforme se vayan produciendo.</p>
 
 
 
-<p>Ahora abre otro terminal y ejecuta </p><p>logger <a class="autolink" title="prueba" href="https://aulavirtual36.educa.madrid.org/ies.leonardodavinci.madrid/mod/webexactivity/view.php?id=58562">prueba</a>. Verás que inmediatamente aparece una nueva entrada en el archivo </p><p>/var/log/syslog con el texto </p><p><a class="autolink" title="prueba" href="https://aulavirtual36.educa.madrid.org/ies.leonardodavinci.madrid/mod/webexactivity/view.php?id=58562">prueba</a>.</p>
+<p>Ahora abre otro terminal y ejecuta </p><p>logger prueba. Verás que inmediatamente aparece una nueva entrada en el archivo </p><p>/var/log/syslog con el texto </p><p>prueba.</p>
 
 
 
@@ -279,12 +279,11 @@ rellenar logs poco sentido tiene.</p>
 
 
 
-<p>De cualquier forma, para esta tarea en particular, de revisar logs, sin dudas prefiero recurrir a </p><p>less, del cual tienes un extenso artículo titulado <a href="https://www.atareao.es/como/menos-es-mas-con-less/" style=":f=;">menos es mas con less</a> y que te recomiendo encarecidamente que leas.</p>
+<p>De cualquier forma, para esta tarea en particular, de revisar logs, sin dudas prefiero recurrir a less.</p>
 
 
 
-<p>En el caso de quieras seguir la evolución del log, tal y como has 
-visto en este capítulo del tutorial, la solución sería recurrir a </p><p>tail -f.</p>
+<p>En el caso de quieras seguir la evolución del log, la solución sería recurrir a </p><p>tail -f.</p>
 
 
 
