@@ -72,9 +72,13 @@ Como puedes ver, es posible pasar argumentos a nuestro script, para lo que tenem
 
 Crea el siguiente script prog1.sh
 
-`#!/bin/bash`
+```
+#!/bin/bash
 
-`echo $1`
+echo $1
+```
+
+
 
 Ahora, solo tienes que ejecutar bash
 
