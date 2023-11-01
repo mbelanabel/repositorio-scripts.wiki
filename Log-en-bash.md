@@ -14,7 +14,7 @@ de las tareas, y para eso es para lo que utilizas, precisamente el </p><p>log en
 
 
 
-<p style=":e class=;"><a href="https://www.atareao.es/wp-content/uploads/2019/08/logging.jpg" style=":ss=;"></a></p><p style=":rc=;">
+<p style=":e class=;">
 
 
 
