@@ -1,1 +1,1 @@
-![cc](https://lh4.googleusercontent.com/8mMY8yx4XyQf5doTTPbEZPZr7h-9PubQeTx5uF5Q6Lz-rgYzBfgs5Vttb9K_gu_7MTlJ-YxWQ4X6WnS3iqSJnLy2ZN1t0c-3D-PA94szg0V7WAMeysm-CxWY0XV1TuJsmg=w1280)
+![cc](https://github.com/mbelanabel/repositorio-scripts/blob/master/imagenes/cc.jpg)
